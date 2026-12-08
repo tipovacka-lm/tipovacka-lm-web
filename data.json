@@ -18073,7 +18073,7 @@
         },
         {
           "alias": "JR",
-          "submitted": false,
+          "submitted": true,
           "imported": false,
           "tips": [
             "",
@@ -18158,7 +18158,7 @@
         },
         {
           "alias": "Mráva",
-          "submitted": false,
+          "submitted": true,
           "imported": false,
           "tips": [
             "",
@@ -20604,7 +20604,7 @@
     }
   ],
   "news": {
-    "round": 4,
+    "round": 5,
     "groupMoment": null
   },
   "missingRound1": [],
@@ -21016,17 +21016,17 @@
       ]
     }
   ],
-  "generatedAt": "2026-11-25T22:36:41.892686+00:00",
-  "fingerprint": "7ec4c70f84d2440a44b47457ad6d39aedf22fbd0e3e7f9978b1d92de178451d5",
+  "generatedAt": "2026-12-08T12:53:44.858747+00:00",
+  "fingerprint": "fa81724312049af413ca029db9b50dacd84393800e57871541c73490f5bb5fc4",
   "health": {
     "status": "ok",
-    "lastSuccessfulRunAt": "2026-11-25T22:36:41.893061+00:00",
-    "lastDataChangeAt": "2026-11-25T22:36:41.892686+00:00",
-    "fingerprint": "7ec4c70f84d2440a44b47457ad6d39aedf22fbd0e3e7f9978b1d92de178451d5",
+    "lastSuccessfulRunAt": "2026-12-08T12:53:44.859003+00:00",
+    "lastDataChangeAt": "2026-12-08T12:53:44.858747+00:00",
+    "fingerprint": "fa81724312049af413ca029db9b50dacd84393800e57871541c73490f5bb5fc4",
     "footballProvider": "ESPN public football feed",
     "sources": {
-      "footballFetchedAt": "2026-11-25T22:35:51.635590+00:00",
-      "whatsappFetchedAt": "2026-11-25T22:35:53.111Z"
+      "footballFetchedAt": "2026-12-08T12:53:01.423611+00:00",
+      "whatsappFetchedAt": "2026-12-08T12:53:02.647Z"
     },
     "whatsappFile": "",
     "whatsappLastMessageAt": null,
