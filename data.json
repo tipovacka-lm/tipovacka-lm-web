@@ -1205,6 +1205,13 @@
       "position": "Attacking Midfielder"
     },
     {
+      "providerId": "409827",
+      "catalogId": "espn:409827",
+      "name": "Jannis Bärtl",
+      "team": "Bayern Munich",
+      "position": "Substitute"
+    },
+    {
       "providerId": "323790",
       "catalogId": "espn:323790",
       "name": "Jonas Urbig",
@@ -2440,6 +2447,13 @@
       "providerId": "332362",
       "catalogId": "espn:332362",
       "name": "Gonçalo Borges",
+      "team": "Feyenoord Rotterdam",
+      "position": "Substitute"
+    },
+    {
+      "providerId": "287461",
+      "catalogId": "espn:287461",
+      "name": "Jakub Moder",
       "team": "Feyenoord Rotterdam",
       "position": "Substitute"
     },
@@ -3998,6 +4012,13 @@
       "position": "Substitute"
     },
     {
+      "providerId": "381057",
+      "catalogId": "espn:381057",
+      "name": "Jim Thwaites",
+      "team": "Manchester United",
+      "position": "Substitute"
+    },
+    {
       "providerId": "276327",
       "catalogId": "espn:276327",
       "name": "Joshua Zirkzee",
@@ -4080,6 +4101,13 @@
       "name": "Patrick Dorgu",
       "team": "Manchester United",
       "position": "Left Back"
+    },
+    {
+      "providerId": "397133",
+      "catalogId": "espn:397133",
+      "name": "Reece Munro",
+      "team": "Manchester United",
+      "position": "Substitute"
     },
     {
       "providerId": "301425",
@@ -4176,6 +4204,13 @@
       "providerId": "5327646",
       "catalogId": "espn:5327646",
       "name": "Claudio Lieto",
+      "team": "Napoli",
+      "position": "Substitute"
+    },
+    {
+      "providerId": "3138825",
+      "catalogId": "espn:3138825",
+      "name": "Claudio Pugliese",
       "team": "Napoli",
       "position": "Substitute"
     },
@@ -4744,7 +4779,7 @@
       "catalogId": "espn:274897",
       "name": "Christoph Baumgartner",
       "team": "RB Leipzig",
-      "position": "Substitute"
+      "position": "Center Midfielder"
     },
     {
       "providerId": "222176",
@@ -17126,12 +17161,53 @@
           "away": "Feyenoord Rotterdam",
           "id": "ucl-6-401915290",
           "kickoff": "2026-12-08T17:45Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 3,
+          "awayGoals": 2,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Viking FK",
+              "scorer": "Kristoffer Askildsen",
+              "assist": "",
+              "minute": "13'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Viking FK",
+              "scorer": "Peter Christiansen",
+              "assist": "Henrik Bjørdal",
+              "minute": "19'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Feyenoord Rotterdam",
+              "scorer": "Givairo Read",
+              "assist": "Jerayno Schaken",
+              "minute": "25'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Viking FK",
+              "scorer": "Gianni Stensness",
+              "assist": "Zlatko Tripic",
+              "minute": "77'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Feyenoord Rotterdam",
+              "scorer": "Luciano Valente",
+              "assist": "",
+              "minute": "87'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915290"
         },
         {
@@ -17141,12 +17217,61 @@
           "away": "Sabah FK",
           "id": "ucl-6-401915372",
           "kickoff": "2026-12-08T17:45Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 4,
+          "awayGoals": 2,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Villarreal",
+              "scorer": "Ayoze Pérez",
+              "assist": "Nicolas Pépé",
+              "minute": "10'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Villarreal",
+              "scorer": "Ayoze Pérez",
+              "assist": "Gerard Moreno",
+              "minute": "12'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Sabah FK",
+              "scorer": "Veljko Simic",
+              "assist": "Ivan Lepinjica",
+              "minute": "27'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Sabah FK",
+              "scorer": "Steve Solvet",
+              "assist": "",
+              "minute": "65'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Villarreal",
+              "scorer": "Pape Gueye",
+              "assist": "Georges Mikautadze",
+              "minute": "71'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Villarreal",
+              "scorer": "Georges Mikautadze",
+              "assist": "",
+              "minute": "90'+5'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915372"
         },
         {
@@ -17393,36 +17518,35 @@
       "entries": [
         {
           "alias": "Andy",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:1",
+            "2:1",
+            "4:1",
+            "3:2",
+            "1:2",
+            "2:2",
+            "3:1",
+            "1:2",
+            "2:2",
+            "1:2",
+            "2:1",
+            "1:3",
+            "2:1",
+            "2:2",
+            "2:2",
+            "1:1",
+            "2:1",
+            "1:1"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 9,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Donyell Malen"
           ],
           "matchPoints": [
-            0,
-            0,
+            11,
+            10,
             0,
             0,
             0,
@@ -17454,60 +17578,70 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "AS Roma",
+              "sourceName": "Donyell Malen",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 21,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Pospec",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:1",
+            "3:1",
+            "3:1",
+            "2:1",
+            "1:2",
+            "2:1",
+            "1:1",
+            "1:2",
+            "2:2",
+            "1:2",
+            "1:1",
+            "1:2",
+            "2:0",
+            "1:2",
+            "1:1",
+            "2:1",
+            "2:1",
+            "1:2"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 1,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Lennart Karl"
           ],
           "matchPoints": [
-            0,
-            0,
+            11,
+            22,
             0,
             0,
             0,
@@ -17539,60 +17673,70 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Lennart Karl",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 33,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Maara",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:2",
+            "3:1",
+            "2:1",
+            "2:2",
+            "1:2",
+            "2:1",
+            "2:1",
+            "1:2",
+            "2:2",
+            "1:2",
+            "1:1",
+            "1:2",
+            "2:1",
+            "1:2",
+            "1:1",
+            "1:2",
+            "2:1",
+            "2:1"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 1,
           "players": [
-            "",
-            ""
+            "Gerard Moreno",
+            "Donyell Malen"
           ],
           "matchPoints": [
-            0,
-            0,
+            5,
+            22,
             0,
             0,
             0,
@@ -17611,11 +17755,11 @@
             0
           ],
           "playerPoints": [
-            0,
+            4,
             0
           ],
           "playerCompleted": [
-            false,
+            true,
             false
           ],
           "playerUnresolved": [
@@ -17624,60 +17768,83 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "resolved",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Villarreal",
+              "sourceName": "Gerard Moreno",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "AS Roma",
+              "sourceName": "Donyell Malen",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "assist",
+                  "count": 1,
+                  "weight": 3,
+                  "points": 3
+                }
+              ],
+              "total": 4
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 31,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Giorgio",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1:2",
+            "2:0",
+            "3:1",
+            "2:1",
+            "1:3",
+            "2:1",
+            "2:1",
+            "1:1",
+            "2:1",
+            "1:2",
+            "1:1",
+            "2:1",
+            "2:1",
+            "1:2",
+            "1:1",
+            "1:1",
+            "2:1",
+            "1:1"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 1,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Ousmane Dembélé"
           ],
           "matchPoints": [
             0,
-            0,
+            18,
             0,
             0,
             0,
@@ -17709,60 +17876,70 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Paris Saint-Germain",
+              "sourceName": "Ousmane Dembélé",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 18,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Mudras",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:1",
+            "2:1",
+            "3:1",
+            "2:2",
+            "1:2",
+            "2:1",
+            "2:1",
+            "1:2",
+            "2:1",
+            "1:2",
+            "2:1",
+            "2:2",
+            "2:1",
+            "2:2",
+            "1:2",
+            "2:1",
+            "2:0",
+            "1:1"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 2,
           "players": [
-            "",
-            ""
+            "Donyell Malen",
+            "Anastasios Douvikas"
           ],
           "matchPoints": [
-            0,
-            0,
+            11,
+            10,
             0,
             0,
             0,
@@ -17794,60 +17971,70 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "AS Roma",
+              "sourceName": "Donyell Malen",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Como",
+              "sourceName": "Anastasios Douvikas",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 21,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Závodka",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1:1",
+            "2:0",
+            "3:1",
+            "2:1",
+            "1:3",
+            "2:2",
+            "2:1",
+            "1:2",
+            "2:2",
+            "1:0",
+            "2:1",
+            "1:2",
+            "2:0",
+            "2:2",
+            "1:1",
+            "2:2",
+            "2:1",
+            "2:2"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 2,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Raphinha"
           ],
           "matchPoints": [
             0,
-            0,
+            9,
             0,
             0,
             0,
@@ -17879,51 +18066,61 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Barcelona",
+              "sourceName": "Raphinha",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 9,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Dvorek",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
             "",
             "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:1",
+            "2:3",
+            "2:2",
+            "2:1",
+            "1:2",
+            "1:2",
+            "2:1",
+            "1:2",
+            "1:2",
+            "2:1",
+            "1:1",
+            "3:2",
+            "1:2",
+            "2:2",
+            "2:1",
+            "1:2"
           ],
           "doubleIndex": null,
           "players": [
@@ -17964,60 +18161,66 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "not_selected",
+              "resolution": "empty",
+              "confidence": 0,
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "not_selected",
+              "resolution": "empty",
+              "confidence": 0,
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "not_selected",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "not_selected",
               "components": [],
               "total": 0
             }
           ],
           "total": 0,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Jayda",
-          "submitted": false,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:1",
+            "2:0",
+            "3:0",
+            "2:1",
+            "1:2",
+            "2:1",
+            "2:1",
+            "1:1",
+            "2:1",
+            "0:1",
+            "1:2",
+            "1:2",
+            "2:1",
+            "1:2",
+            "2:1",
+            "1:2",
+            "2:1",
+            "2:1"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 1,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Donyell Malen"
           ],
           "matchPoints": [
-            0,
-            0,
+            11,
+            18,
             0,
             0,
             0,
@@ -18049,60 +18252,70 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "AS Roma",
+              "sourceName": "Donyell Malen",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 29,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "JR",
-          "submitted": true,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "2:1",
+            "3:0",
+            "3:0",
+            "3:1",
+            "1:2",
+            "2:0",
+            "2:0",
+            "1:1",
+            "2:1",
+            "1:2",
+            "1:2",
+            "1:2",
+            "2:1",
+            "1:2",
+            "2:1",
+            "1:1",
+            "3:1",
+            "2:1"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 2,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Florian Wirtz"
           ],
           "matchPoints": [
-            0,
-            0,
+            11,
+            10,
             0,
             0,
             0,
@@ -18134,60 +18347,70 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "exact",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "exact",
+              "confidence": 1,
+              "team": "Liverpool",
+              "sourceName": "Florian Wirtz",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 21,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         },
         {
           "alias": "Mráva",
-          "submitted": true,
-          "imported": false,
+          "imported": true,
           "tips": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "1:1",
+            "2:0",
+            "3:1",
+            "2:1",
+            "1:1",
+            "2:1",
+            "1:1",
+            "1:2",
+            "1:1",
+            "1:2",
+            "2:2",
+            "1:0",
+            "3:1",
+            "1:1",
+            "2:1",
+            "1:2",
+            "2:0",
+            "2:0"
           ],
-          "doubleIndex": null,
+          "doubleIndex": 2,
           "players": [
-            "",
-            ""
+            "Michael Olise",
+            "Raphinha"
           ],
           "matchPoints": [
             0,
-            0,
+            9,
             0,
             0,
             0,
@@ -18219,32 +18442,43 @@
           ],
           "playerStatuses": [
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Bayern Munich",
+              "sourceName": "Michael Olise",
+              "suggestions": []
             },
             {
-              "status": "hidden"
+              "status": "pending",
+              "resolution": "provider_id",
+              "confidence": 1,
+              "team": "Barcelona",
+              "sourceName": "Raphinha",
+              "suggestions": []
             }
           ],
           "playerBreakdowns": [
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             },
             {
-              "status": "hidden",
+              "status": "pending",
               "components": [],
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 9,
           "exactDouble": 0,
-          "roundWinner": false
+          "roundWinner": false,
+          "submitted": true
         }
       ],
       "complete": false,
-      "max": 0,
-      "tipsRevealed": false
+      "max": 33,
+      "tipsRevealed": true
     },
     {
       "round": 7,
@@ -20513,20 +20747,20 @@
   ],
   "standings": [
     {
-      "alias": "Andy",
+      "alias": "Maara",
       "roundWins": 1,
-      "exactDoubles": 0,
-      "playerPoints": 55,
-      "total": 849,
+      "exactDoubles": 1,
+      "playerPoints": 69.5,
+      "total": 879,
       "rank": 1,
       "finance": 8000
     },
     {
-      "alias": "Maara",
+      "alias": "Andy",
       "roundWins": 1,
-      "exactDoubles": 1,
-      "playerPoints": 65.5,
-      "total": 848,
+      "exactDoubles": 0,
+      "playerPoints": 55,
+      "total": 870,
       "rank": 2,
       "finance": 4000
     },
@@ -20535,7 +20769,7 @@
       "roundWins": 1,
       "exactDoubles": 0,
       "playerPoints": 70,
-      "total": 848,
+      "total": 869,
       "rank": 3,
       "finance": 1500
     },
@@ -20544,7 +20778,7 @@
       "roundWins": 1,
       "exactDoubles": 0,
       "playerPoints": 34.5,
-      "total": 830.5,
+      "total": 851.5,
       "rank": 4,
       "finance": -500
     },
@@ -20553,7 +20787,7 @@
       "roundWins": 1,
       "exactDoubles": 0,
       "playerPoints": 53,
-      "total": 816.5,
+      "total": 845.5,
       "rank": 5,
       "finance": -1000
     },
@@ -20562,7 +20796,7 @@
       "roundWins": 0,
       "exactDoubles": 0,
       "playerPoints": 62.5,
-      "total": 803.5,
+      "total": 836.5,
       "rank": 6,
       "finance": -1500
     },
@@ -20571,7 +20805,7 @@
       "roundWins": 0,
       "exactDoubles": 0,
       "playerPoints": 61.5,
-      "total": 795.5,
+      "total": 804.5,
       "rank": 7,
       "finance": -2000
     },
@@ -20580,7 +20814,7 @@
       "roundWins": 0,
       "exactDoubles": 0,
       "playerPoints": 66.5,
-      "total": 766.5,
+      "total": 784.5,
       "rank": 8,
       "finance": -2500
     },
@@ -20598,7 +20832,7 @@
       "roundWins": 0,
       "exactDoubles": 1,
       "playerPoints": 55,
-      "total": 731,
+      "total": 740,
       "rank": 10,
       "finance": -3500
     }
@@ -21016,17 +21250,17 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-08T12:53:44.858747+00:00",
-  "fingerprint": "fa81724312049af413ca029db9b50dacd84393800e57871541c73490f5bb5fc4",
+  "generatedAt": "2026-12-08T19:52:49.709527+00:00",
+  "fingerprint": "fef00181a9c190a8a9d205053cddcf627b087d8f3b453f1a82cda1b4cf92b009",
   "health": {
-    "status": "ok",
-    "lastSuccessfulRunAt": "2026-12-08T12:53:44.859003+00:00",
-    "lastDataChangeAt": "2026-12-08T12:53:44.858747+00:00",
-    "fingerprint": "fa81724312049af413ca029db9b50dacd84393800e57871541c73490f5bb5fc4",
+    "status": "warning",
+    "lastSuccessfulRunAt": "2026-12-08T19:52:49.709899+00:00",
+    "lastDataChangeAt": "2026-12-08T19:52:49.709527+00:00",
+    "fingerprint": "fef00181a9c190a8a9d205053cddcf627b087d8f3b453f1a82cda1b4cf92b009",
     "footballProvider": "ESPN public football feed",
     "sources": {
-      "footballFetchedAt": "2026-12-08T12:53:01.423611+00:00",
-      "whatsappFetchedAt": "2026-12-08T12:53:02.647Z"
+      "footballFetchedAt": "2026-12-08T19:51:58.518838+00:00",
+      "whatsappFetchedAt": "2026-12-08T19:51:59.779Z"
     },
     "whatsappFile": "",
     "whatsappLastMessageAt": null,
@@ -21034,23 +21268,26 @@
     "whatsappEvents": 0,
     "whatsappIssues": 0,
     "emailBlocks": 0,
-    "unknownOrLateEvents": 0,
+    "unknownOrLateEvents": 2,
     "metrics": {
       "providerFailures": 0,
       "missingDetails": 0,
       "unknownSenders": 0,
-      "lateEvents": 0,
+      "lateEvents": 2,
       "publicationVerification": "pending_external_confirmation",
       "whatsappIssues": 0,
-      "auditReasons": {},
+      "auditReasons": {
+        "late_match_tip": 2
+      },
       "playerResolution": {
         "statuses": {
           "did_not_play": 2,
-          "resolved": 98
+          "pending": 17,
+          "resolved": 99
         },
         "methods": {
-          "exact": 36,
-          "provider_id": 64
+          "exact": 38,
+          "provider_id": 80
         },
         "completedRoundReviews": 0,
         "fuzzyMatches": 0,
