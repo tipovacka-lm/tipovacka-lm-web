@@ -4779,7 +4779,7 @@
       "catalogId": "espn:274897",
       "name": "Christoph Baumgartner",
       "team": "RB Leipzig",
-      "position": "Center Midfielder"
+      "position": "Attacking Midfielder"
     },
     {
       "providerId": "222176",
@@ -17281,12 +17281,77 @@
           "away": "Slavia Prague",
           "id": "ucl-6-401915284",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 3,
+          "awayGoals": 5,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Bayern Munich",
+              "scorer": "Hiroki Ito",
+              "assist": "Aleksandar Pavlovic",
+              "minute": "5'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Slavia Prague",
+              "scorer": "David Jurásek",
+              "assist": "Wiktor Nowak",
+              "minute": "19'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Slavia Prague",
+              "scorer": "Oskar Kubiak",
+              "assist": "David Jurásek",
+              "minute": "40'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Slavia Prague",
+              "scorer": "David Jurásek",
+              "assist": "Michal Sadílek",
+              "minute": "45'+1'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Bayern Munich",
+              "scorer": "Lennart Karl",
+              "assist": "Aleksandar Pavlovic",
+              "minute": "49'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Slavia Prague",
+              "scorer": "Oskar Kubiak",
+              "assist": "David Jurásek",
+              "minute": "64'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Bayern Munich",
+              "scorer": "Michael Olise",
+              "assist": "Joshua Kimmich",
+              "minute": "76'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Slavia Prague",
+              "scorer": "Mubarak Suleiman",
+              "assist": "Emmanuel Dennis Ayaosi",
+              "minute": "78'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915284"
         },
         {
@@ -17296,12 +17361,37 @@
           "away": "Manchester City",
           "id": "ucl-6-401915285",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 2,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Barcelona",
+              "scorer": "Fermín López",
+              "assist": "",
+              "minute": "34'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Manchester City",
+              "scorer": "Erling Haaland",
+              "assist": "",
+              "minute": "73'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Barcelona",
+              "scorer": "Raphinha",
+              "assist": "Dani Olmo",
+              "minute": "78'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915285"
         },
         {
@@ -17311,12 +17401,29 @@
           "away": "Paris Saint-Germain",
           "id": "ucl-6-401915286",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 1,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Aston Villa",
+              "scorer": "Leon Goretzka",
+              "assist": "Johan Manzambi",
+              "minute": "35'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Paris Saint-Germain",
+              "scorer": "Willian Pacho",
+              "assist": "Vitinha",
+              "minute": "88'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915286"
         },
         {
@@ -17326,12 +17433,37 @@
           "away": "Club Brugge",
           "id": "ucl-6-401915287",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 2,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Napoli",
+              "scorer": "Rasmus Højlund",
+              "assist": "Noa Lang",
+              "minute": "10'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Club Brugge",
+              "scorer": "Nicolo Tresoldi",
+              "assist": "Carlos Forbs",
+              "minute": "36'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Napoli",
+              "scorer": "Kevin De Bruyne",
+              "assist": "",
+              "minute": "81'",
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
           "providerId": "401915287"
         },
         {
@@ -17341,9 +17473,9 @@
           "away": "Sporting CP",
           "id": "ucl-6-401915288",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 0,
+          "awayGoals": 0,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
           "goals": [],
@@ -17356,12 +17488,61 @@
           "away": "Galatasaray",
           "id": "ucl-6-401915289",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 3,
+          "awayGoals": 3,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "AEK Athens",
+              "scorer": "Luka Jovic",
+              "assist": "",
+              "minute": "25'",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "team": "Galatasaray",
+              "scorer": "Lucas Torreira",
+              "assist": "Alexey Batrakov",
+              "minute": "41'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Galatasaray",
+              "scorer": "Baris Alper Yilmaz",
+              "assist": "Davinson Sánchez",
+              "minute": "49'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "AEK Athens",
+              "scorer": "Zini",
+              "assist": "Lazaros Rota",
+              "minute": "66'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Galatasaray",
+              "scorer": "Baris Alper Yilmaz",
+              "assist": "Alexey Batrakov",
+              "minute": "69'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "AEK Athens",
+              "scorer": "Zini",
+              "assist": "",
+              "minute": "90'+2'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915289"
         },
         {
@@ -17371,12 +17552,29 @@
           "away": "RB Leipzig",
           "id": "ucl-6-401915371",
           "kickoff": "2026-12-08T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 1,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Manchester United",
+              "scorer": "Mason Mount",
+              "assist": "Joshua Zirkzee",
+              "minute": "33'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "RB Leipzig",
+              "scorer": "Ridle Baku",
+              "assist": "Brajan Gruda",
+              "minute": "63'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915371"
         },
         {
@@ -17548,12 +17746,12 @@
             11,
             10,
             0,
+            11,
+            5,
+            5,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
+            13,
             0,
             0,
             0,
@@ -17565,12 +17763,12 @@
             0
           ],
           "playerPoints": [
-            0,
+            6,
             0
           ],
           "playerCompleted": [
-            false,
-            false
+            true,
+            true
           ],
           "playerUnresolved": [
             false,
@@ -17578,7 +17776,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -17586,7 +17784,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "AS Roma",
@@ -17596,17 +17794,43 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "yellow",
+                  "count": 1,
+                  "weight": -0.5,
+                  "points": -0.5
+                }
+              ],
               "total": 0
             }
           ],
-          "total": 21,
+          "total": 61,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -17643,12 +17867,12 @@
             11,
             22,
             0,
+            15,
+            5,
+            15,
+            13,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            13,
             0,
             0,
             0,
@@ -17660,12 +17884,12 @@
             0
           ],
           "playerPoints": [
-            0,
-            0
+            6,
+            3.5
           ],
           "playerCompleted": [
-            false,
-            false
+            true,
+            true
           ],
           "playerUnresolved": [
             false,
@@ -17673,7 +17897,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -17681,7 +17905,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -17691,17 +17915,43 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 3,
+                  "points": 3
+                }
+              ],
+              "total": 3.5
             }
           ],
-          "total": 33,
+          "total": 103.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -17738,12 +17988,12 @@
             5,
             22,
             0,
+            5,
+            5,
+            15,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
+            13,
             0,
             0,
             0,
@@ -17760,7 +18010,7 @@
           ],
           "playerCompleted": [
             true,
-            false
+            true
           ],
           "playerUnresolved": [
             false,
@@ -17776,7 +18026,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "AS Roma",
@@ -17804,12 +18054,25 @@
               "total": 4
             },
             {
-              "status": "pending",
-              "components": [],
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "yellow",
+                  "count": 1,
+                  "weight": -0.5,
+                  "points": -0.5
+                }
+              ],
               "total": 0
             }
           ],
-          "total": 31,
+          "total": 69,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -17846,12 +18109,12 @@
             0,
             18,
             0,
+            15,
+            4,
+            15,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            11,
+            5,
             0,
             0,
             0,
@@ -17863,12 +18126,12 @@
             0
           ],
           "playerPoints": [
-            0,
-            0
+            6,
+            0.5
           ],
           "playerCompleted": [
-            false,
-            false
+            true,
+            true
           ],
           "playerUnresolved": [
             false,
@@ -17876,7 +18139,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -17884,7 +18147,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Paris Saint-Germain",
@@ -17894,17 +18157,37 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                }
+              ],
+              "total": 0.5
             }
           ],
-          "total": 18,
+          "total": 74.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -17941,12 +18224,12 @@
             11,
             10,
             0,
+            5,
+            5,
+            15,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
+            5,
             0,
             0,
             0,
@@ -17962,7 +18245,7 @@
             0
           ],
           "playerCompleted": [
-            false,
+            true,
             false
           ],
           "playerUnresolved": [
@@ -17971,7 +18254,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "AS Roma",
@@ -17989,8 +18272,21 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "yellow",
+                  "count": 1,
+                  "weight": -1,
+                  "points": -1
+                }
+              ],
               "total": 0
             },
             {
@@ -17999,7 +18295,7 @@
               "total": 0
             }
           ],
-          "total": 21,
+          "total": 51,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18036,12 +18332,12 @@
             0,
             9,
             0,
+            15,
+            4,
+            5,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
+            13,
             0,
             0,
             0,
@@ -18053,12 +18349,12 @@
             0
           ],
           "playerPoints": [
-            0,
-            0
+            6,
+            3.5
           ],
           "playerCompleted": [
-            false,
-            false
+            true,
+            true
           ],
           "playerUnresolved": [
             false,
@@ -18066,7 +18362,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -18074,7 +18370,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Barcelona",
@@ -18084,17 +18380,43 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 3,
+                  "points": 3
+                }
+              ],
+              "total": 3.5
             }
           ],
-          "total": 9,
+          "total": 55.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18132,11 +18454,11 @@
             0,
             0,
             0,
+            13,
+            15,
             0,
             0,
-            0,
-            0,
-            0,
+            5,
             0,
             0,
             0,
@@ -18185,7 +18507,7 @@
               "total": 0
             }
           ],
-          "total": 0,
+          "total": 33,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18222,12 +18544,12 @@
             11,
             18,
             0,
+            15,
+            5,
+            15,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            11,
+            5,
             0,
             0,
             0,
@@ -18239,12 +18561,12 @@
             0
           ],
           "playerPoints": [
-            0,
+            6,
             0
           ],
           "playerCompleted": [
-            false,
-            false
+            true,
+            true
           ],
           "playerUnresolved": [
             false,
@@ -18252,7 +18574,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -18260,7 +18582,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "AS Roma",
@@ -18270,17 +18592,43 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "yellow",
+                  "count": 1,
+                  "weight": -0.5,
+                  "points": -0.5
+                }
+              ],
               "total": 0
             }
           ],
-          "total": 29,
+          "total": 86,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18317,12 +18665,12 @@
             11,
             10,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            12,
+            5,
+            12,
+            4,
+            11,
+            5,
             0,
             0,
             0,
@@ -18334,11 +18682,11 @@
             0
           ],
           "playerPoints": [
-            0,
+            6,
             0
           ],
           "playerCompleted": [
-            false,
+            true,
             false
           ],
           "playerUnresolved": [
@@ -18347,7 +18695,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "exact",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -18365,9 +18713,22 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
               "status": "pending",
@@ -18375,7 +18736,7 @@
               "total": 0
             }
           ],
-          "total": 21,
+          "total": 76,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18412,12 +18773,12 @@
             0,
             9,
             0,
+            15,
+            15,
+            15,
+            13,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            15,
             0,
             0,
             0,
@@ -18429,12 +18790,12 @@
             0
           ],
           "playerPoints": [
-            0,
-            0
+            6,
+            3.5
           ],
           "playerCompleted": [
-            false,
-            false
+            true,
+            true
           ],
           "playerUnresolved": [
             false,
@@ -18442,7 +18803,7 @@
           ],
           "playerStatuses": [
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Bayern Munich",
@@ -18450,7 +18811,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Barcelona",
@@ -18460,24 +18821,50 @@
           ],
           "playerBreakdowns": [
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 1,
+                  "points": 1
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 5,
+                  "points": 5
+                }
+              ],
+              "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 3,
+                  "points": 3
+                }
+              ],
+              "total": 3.5
             }
           ],
-          "total": 9,
+          "total": 91.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
         }
       ],
       "complete": false,
-      "max": 33,
+      "max": 103.5,
       "tipsRevealed": true
     },
     {
@@ -20747,38 +21134,38 @@
   ],
   "standings": [
     {
+      "alias": "JR",
+      "roundWins": 1,
+      "exactDoubles": 0,
+      "playerPoints": 76,
+      "total": 924,
+      "rank": 1,
+      "finance": 8000
+    },
+    {
       "alias": "Maara",
       "roundWins": 1,
       "exactDoubles": 1,
       "playerPoints": 69.5,
-      "total": 879,
-      "rank": 1,
-      "finance": 8000
+      "total": 917,
+      "rank": 2,
+      "finance": 4000
     },
     {
       "alias": "Andy",
       "roundWins": 1,
       "exactDoubles": 0,
-      "playerPoints": 55,
-      "total": 870,
-      "rank": 2,
-      "finance": 4000
-    },
-    {
-      "alias": "JR",
-      "roundWins": 1,
-      "exactDoubles": 0,
-      "playerPoints": 70,
-      "total": 869,
+      "playerPoints": 61,
+      "total": 910,
       "rank": 3,
       "finance": 1500
     },
     {
-      "alias": "Mudras",
-      "roundWins": 1,
+      "alias": "Pospec",
+      "roundWins": 0,
       "exactDoubles": 0,
-      "playerPoints": 34.5,
-      "total": 851.5,
+      "playerPoints": 72,
+      "total": 907,
       "rank": 4,
       "finance": -500
     },
@@ -20786,26 +21173,26 @@
       "alias": "Jayda",
       "roundWins": 1,
       "exactDoubles": 0,
-      "playerPoints": 53,
-      "total": 845.5,
+      "playerPoints": 59,
+      "total": 902.5,
       "rank": 5,
       "finance": -1000
-    },
-    {
-      "alias": "Pospec",
-      "roundWins": 0,
-      "exactDoubles": 0,
-      "playerPoints": 62.5,
-      "total": 836.5,
-      "rank": 6,
-      "finance": -1500
     },
     {
       "alias": "Mráva",
       "roundWins": 0,
       "exactDoubles": 0,
-      "playerPoints": 61.5,
-      "total": 804.5,
+      "playerPoints": 71,
+      "total": 887,
+      "rank": 6,
+      "finance": -1500
+    },
+    {
+      "alias": "Mudras",
+      "roundWins": 1,
+      "exactDoubles": 0,
+      "playerPoints": 34.5,
+      "total": 881.5,
       "rank": 7,
       "finance": -2000
     },
@@ -20813,8 +21200,8 @@
       "alias": "Giorgio",
       "roundWins": 0,
       "exactDoubles": 0,
-      "playerPoints": 66.5,
-      "total": 784.5,
+      "playerPoints": 73,
+      "total": 841,
       "rank": 8,
       "finance": -2500
     },
@@ -20823,7 +21210,7 @@
       "roundWins": 0,
       "exactDoubles": 1,
       "playerPoints": 44,
-      "total": 764.5,
+      "total": 797.5,
       "rank": 9,
       "finance": -3000
     },
@@ -20831,8 +21218,8 @@
       "alias": "Závodka",
       "roundWins": 0,
       "exactDoubles": 1,
-      "playerPoints": 55,
-      "total": 740,
+      "playerPoints": 64.5,
+      "total": 786.5,
       "rank": 10,
       "finance": -3500
     }
@@ -21250,17 +21637,17 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-08T19:52:49.709527+00:00",
-  "fingerprint": "fef00181a9c190a8a9d205053cddcf627b087d8f3b453f1a82cda1b4cf92b009",
+  "generatedAt": "2026-12-09T14:21:50.225238+00:00",
+  "fingerprint": "1d0d07c98f21cb4b9752a4bff278315d9ebf3a6b10c9fbe04958119bff8cf668",
   "health": {
     "status": "warning",
-    "lastSuccessfulRunAt": "2026-12-08T19:52:49.709899+00:00",
-    "lastDataChangeAt": "2026-12-08T19:52:49.709527+00:00",
-    "fingerprint": "fef00181a9c190a8a9d205053cddcf627b087d8f3b453f1a82cda1b4cf92b009",
+    "lastSuccessfulRunAt": "2026-12-09T14:21:50.225576+00:00",
+    "lastDataChangeAt": "2026-12-09T14:21:50.225238+00:00",
+    "fingerprint": "1d0d07c98f21cb4b9752a4bff278315d9ebf3a6b10c9fbe04958119bff8cf668",
     "footballProvider": "ESPN public football feed",
     "sources": {
-      "footballFetchedAt": "2026-12-08T19:51:58.518838+00:00",
-      "whatsappFetchedAt": "2026-12-08T19:51:59.779Z"
+      "footballFetchedAt": "2026-12-09T14:21:07.810083+00:00",
+      "whatsappFetchedAt": "2026-12-09T14:21:09.845Z"
     },
     "whatsappFile": "",
     "whatsappLastMessageAt": null,
@@ -21282,8 +21669,8 @@
       "playerResolution": {
         "statuses": {
           "did_not_play": 2,
-          "pending": 17,
-          "resolved": 99
+          "pending": 2,
+          "resolved": 114
         },
         "methods": {
           "exact": 38,
