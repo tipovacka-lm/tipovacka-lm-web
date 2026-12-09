@@ -925,6 +925,13 @@
       "position": "Substitute"
     },
     {
+      "providerId": "405502",
+      "catalogId": "espn:405502",
+      "name": "Salvi Esquivel",
+      "team": "Atlético Madrid",
+      "position": "Substitute"
+    },
+    {
       "providerId": "323703",
       "catalogId": "espn:323703",
       "name": "Alejandro Balde",
@@ -1429,6 +1436,13 @@
       "position": "Substitute"
     },
     {
+      "providerId": "3130704",
+      "catalogId": "espn:3130704",
+      "name": "Martin Lund Andersen",
+      "team": "Bodo/Glimt",
+      "position": "Substitute"
+    },
+    {
       "providerId": "217655",
       "catalogId": "espn:217655",
       "name": "Nikita Haykin",
@@ -1555,6 +1569,13 @@
       "position": "Goalkeeper"
     },
     {
+      "providerId": "3102556",
+      "catalogId": "espn:3102556",
+      "name": "Jan-Luca Riedl",
+      "team": "Borussia Dortmund",
+      "position": "Substitute"
+    },
+    {
       "providerId": "324820",
       "catalogId": "espn:324820",
       "name": "Jobe Bellingham",
@@ -1623,6 +1644,13 @@
       "name": "Maximilian Beier",
       "team": "Borussia Dortmund",
       "position": "Left Midfielder"
+    },
+    {
+      "providerId": "414315",
+      "catalogId": "espn:414315",
+      "name": "Miguel Adje",
+      "team": "Borussia Dortmund",
+      "position": "Substitute"
     },
     {
       "providerId": "286828",
@@ -17584,12 +17612,37 @@
           "away": "Shakhtar Donetsk",
           "id": "ucl-6-401915282",
           "kickoff": "2026-12-09T17:45Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 0,
+          "awayGoals": 3,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Shakhtar Donetsk",
+              "scorer": "Alisson Santana",
+              "assist": "",
+              "minute": "4'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Shakhtar Donetsk",
+              "scorer": "Marlon Gomes",
+              "assist": "Yehor Nazaryna",
+              "minute": "55'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Shakhtar Donetsk",
+              "scorer": "Luca Meirelles",
+              "assist": "Marlon Gomes",
+              "minute": "59'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915282"
         },
         {
@@ -17599,9 +17652,9 @@
           "away": "Como",
           "id": "ucl-6-401915283",
           "kickoff": "2026-12-09T17:45Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 0,
+          "awayGoals": 0,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
           "goals": [],
@@ -17614,12 +17667,45 @@
           "away": "Fenerbahce",
           "id": "ucl-6-401915281",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 2,
+          "awayGoals": 2,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Fenerbahce",
+              "scorer": "Matteo Guendouzi",
+              "assist": "",
+              "minute": "26'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "LASK Linz",
+              "scorer": "Samuel Adeniran",
+              "assist": "Robert Ljubicic",
+              "minute": "58'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Fenerbahce",
+              "scorer": "Mason Greenwood",
+              "assist": "Archie Brown",
+              "minute": "76'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "LASK Linz",
+              "scorer": "Christoph Lang",
+              "assist": "",
+              "minute": "83'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915281"
         },
         {
@@ -17629,12 +17715,21 @@
           "away": "Lille",
           "id": "ucl-6-401915365",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 0,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Lille",
+              "scorer": "Ayase Ueda",
+              "assist": "Soriba Diaoune",
+              "minute": "3'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915365"
         },
         {
@@ -17644,12 +17739,29 @@
           "away": "Atlético Madrid",
           "id": "ucl-6-401915366",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 1,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Atlético Madrid",
+              "scorer": "Alejandro Grimaldo",
+              "assist": "",
+              "minute": "20'",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "team": "PSV Eindhoven",
+              "scorer": "Ricardo Pepi",
+              "assist": "",
+              "minute": "85'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915366"
         },
         {
@@ -17659,12 +17771,61 @@
           "away": "Real Madrid",
           "id": "ucl-6-401915367",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 2,
+          "awayGoals": 4,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Real Madrid",
+              "scorer": "Kylian Mbappé",
+              "assist": "Yan Diomande",
+              "minute": "2'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Real Madrid",
+              "scorer": "Yan Diomande",
+              "assist": "Eduardo Camavinga",
+              "minute": "4'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Arsenal",
+              "scorer": "Martin Ødegaard",
+              "assist": "Myles Lewis-Skelly",
+              "minute": "13'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Real Madrid",
+              "scorer": "Kylian Mbappé",
+              "assist": "Federico Valverde",
+              "minute": "19'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Arsenal",
+              "scorer": "Viktor Gyökeres",
+              "assist": "Declan Rice",
+              "minute": "38'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Real Madrid",
+              "scorer": "Jude Bellingham",
+              "assist": "Dean Huijsen",
+              "minute": "45'+3'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915367"
         },
         {
@@ -17674,12 +17835,37 @@
           "away": "Internazionale",
           "id": "ucl-6-401915368",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 2,
+          "awayGoals": 1,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Internazionale",
+              "scorer": "Federico Dimarco",
+              "assist": "Lautaro Martínez",
+              "minute": "44'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Borussia Dortmund",
+              "scorer": "Serhou Guirassy",
+              "assist": "",
+              "minute": "63'",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "team": "Borussia Dortmund",
+              "scorer": "Maximilian Beier",
+              "assist": "Fábio Silva",
+              "minute": "90'+5'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915368"
         },
         {
@@ -17689,12 +17875,37 @@
           "away": "FC Porto",
           "id": "ucl-6-401915369",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 1,
+          "awayGoals": 2,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Liverpool",
+              "scorer": "Florian Wirtz",
+              "assist": "Bradley Barcola",
+              "minute": "60'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "FC Porto",
+              "scorer": "Pepê",
+              "assist": "",
+              "minute": "80'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "FC Porto",
+              "scorer": "Borja Sainz",
+              "assist": "",
+              "minute": "89'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915369"
         },
         {
@@ -17704,12 +17915,45 @@
           "away": "Bodo/Glimt",
           "id": "ucl-6-401915370",
           "kickoff": "2026-12-09T20:00Z",
-          "completed": false,
-          "homeGoals": null,
-          "awayGoals": null,
+          "completed": true,
+          "homeGoals": 4,
+          "awayGoals": 0,
           "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
           "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-          "goals": [],
+          "goals": [
+            {
+              "team": "Lens",
+              "scorer": "Florian Thauvin",
+              "assist": "Florian Sotoca",
+              "minute": "20'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Lens",
+              "scorer": "Franjo Ivanovic",
+              "assist": "Florian Thauvin",
+              "minute": "34'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Lens",
+              "scorer": "Andrija Bulatovic",
+              "assist": "Florian Thauvin",
+              "minute": "61'",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "team": "Lens",
+              "scorer": "Florian Thauvin",
+              "assist": "Matthieu Udol",
+              "minute": "68'",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
           "providerId": "401915370"
         }
       ],
@@ -17752,13 +17996,13 @@
             0,
             0,
             13,
+            22,
             0,
+            2,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            13,
+            4,
+            5,
             0,
             0
           ],
@@ -17830,7 +18074,7 @@
               "total": 0
             }
           ],
-          "total": 61,
+          "total": 107,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -17873,13 +18117,13 @@
             13,
             0,
             13,
+            11,
+            13,
+            5,
             0,
+            5,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            15,
             0,
             0
           ],
@@ -17951,9 +18195,9 @@
               "total": 3.5
             }
           ],
-          "total": 103.5,
+          "total": 152.5,
           "exactDouble": 0,
-          "roundWinner": false,
+          "roundWinner": true,
           "submitted": true
         },
         {
@@ -17994,15 +18238,15 @@
             0,
             0,
             13,
+            11,
+            13,
+            5,
+            0,
+            5,
             0,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            10
           ],
           "playerPoints": [
             4,
@@ -18072,7 +18316,7 @@
               "total": 0
             }
           ],
-          "total": 69,
+          "total": 113,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18115,13 +18359,13 @@
             0,
             11,
             5,
+            11,
+            13,
+            5,
             0,
+            5,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            5,
             0,
             0
           ],
@@ -18187,7 +18431,7 @@
               "total": 0.5
             }
           ],
-          "total": 74.5,
+          "total": 113.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18218,7 +18462,7 @@
           "doubleIndex": 2,
           "players": [
             "Donyell Malen",
-            "Anastasios Douvikas"
+            "Tasos Douvikas"
           ],
           "matchPoints": [
             11,
@@ -18230,13 +18474,13 @@
             0,
             0,
             5,
+            11,
             0,
+            15,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            13,
+            10,
+            15,
             0,
             0
           ],
@@ -18246,7 +18490,7 @@
           ],
           "playerCompleted": [
             true,
-            false
+            true
           ],
           "playerUnresolved": [
             false,
@@ -18262,11 +18506,11 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "provider_id",
               "confidence": 1,
               "team": "Como",
-              "sourceName": "Anastasios Douvikas",
+              "sourceName": "Tasos Douvikas",
               "suggestions": []
             }
           ],
@@ -18290,12 +18534,12 @@
               "total": 0
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "components": [],
               "total": 0
             }
           ],
-          "total": 51,
+          "total": 115,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18340,13 +18584,13 @@
             13,
             0,
             0,
+            5,
             0,
+            13,
             0,
+            5,
             0,
-            0,
-            0,
-            0,
-            0
+            2
           ],
           "playerPoints": [
             6,
@@ -18416,7 +18660,7 @@
               "total": 3.5
             }
           ],
-          "total": 55.5,
+          "total": 80.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18459,13 +18703,13 @@
             0,
             0,
             5,
+            11,
             0,
+            5,
+            5,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
+            10,
+            5,
             0,
             0
           ],
@@ -18507,7 +18751,7 @@
               "total": 0
             }
           ],
-          "total": 33,
+          "total": 69,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18550,15 +18794,15 @@
             0,
             11,
             5,
+            11,
+            0,
+            5,
+            0,
+            5,
             0,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            10
           ],
           "playerPoints": [
             6,
@@ -18628,7 +18872,7 @@
               "total": 0
             }
           ],
-          "total": 86,
+          "total": 117,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18671,23 +18915,23 @@
             4,
             11,
             5,
+            11,
             0,
+            5,
             0,
+            5,
             0,
+            5,
             0,
-            0,
-            0,
-            0,
-            0,
-            0
+            10
           ],
           "playerPoints": [
             6,
-            0
+            3.5
           ],
           "playerCompleted": [
             true,
-            false
+            true
           ],
           "playerUnresolved": [
             false,
@@ -18703,7 +18947,7 @@
               "suggestions": []
             },
             {
-              "status": "pending",
+              "status": "resolved",
               "resolution": "exact",
               "confidence": 1,
               "team": "Liverpool",
@@ -18731,12 +18975,25 @@
               "total": 6
             },
             {
-              "status": "pending",
-              "components": [],
-              "total": 0
+              "status": "resolved",
+              "components": [
+                {
+                  "key": "start",
+                  "count": 1,
+                  "weight": 0.5,
+                  "points": 0.5
+                },
+                {
+                  "key": "goal",
+                  "count": 1,
+                  "weight": 3,
+                  "points": 3
+                }
+              ],
+              "total": 3.5
             }
           ],
-          "total": 76,
+          "total": 115.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
@@ -18779,15 +19036,15 @@
             13,
             0,
             15,
+            11,
+            11,
+            0,
+            0,
+            15,
             0,
             0,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            11
           ],
           "playerPoints": [
             6,
@@ -18857,14 +19114,14 @@
               "total": 3.5
             }
           ],
-          "total": 91.5,
+          "total": 139.5,
           "exactDouble": 0,
           "roundWinner": false,
           "submitted": true
         }
       ],
-      "complete": false,
-      "max": 103.5,
+      "complete": true,
+      "max": 152.5,
       "tipsRevealed": true
     },
     {
@@ -21137,8 +21394,8 @@
       "alias": "JR",
       "roundWins": 1,
       "exactDoubles": 0,
-      "playerPoints": 76,
-      "total": 924,
+      "playerPoints": 79.5,
+      "total": 963.5,
       "rank": 1,
       "finance": 8000
     },
@@ -21147,34 +21404,34 @@
       "roundWins": 1,
       "exactDoubles": 1,
       "playerPoints": 69.5,
-      "total": 917,
+      "total": 961,
       "rank": 2,
       "finance": 4000
+    },
+    {
+      "alias": "Pospec",
+      "roundWins": 1,
+      "exactDoubles": 0,
+      "playerPoints": 72,
+      "total": 956,
+      "rank": 3,
+      "finance": 1500
     },
     {
       "alias": "Andy",
       "roundWins": 1,
       "exactDoubles": 0,
       "playerPoints": 61,
-      "total": 910,
-      "rank": 3,
-      "finance": 1500
-    },
-    {
-      "alias": "Pospec",
-      "roundWins": 0,
-      "exactDoubles": 0,
-      "playerPoints": 72,
-      "total": 907,
+      "total": 956,
       "rank": 4,
       "finance": -500
     },
     {
-      "alias": "Jayda",
+      "alias": "Mudras",
       "roundWins": 1,
       "exactDoubles": 0,
-      "playerPoints": 59,
-      "total": 902.5,
+      "playerPoints": 34.5,
+      "total": 945.5,
       "rank": 5,
       "finance": -1000
     },
@@ -21183,16 +21440,16 @@
       "roundWins": 0,
       "exactDoubles": 0,
       "playerPoints": 71,
-      "total": 887,
+      "total": 935,
       "rank": 6,
       "finance": -1500
     },
     {
-      "alias": "Mudras",
+      "alias": "Jayda",
       "roundWins": 1,
       "exactDoubles": 0,
-      "playerPoints": 34.5,
-      "total": 881.5,
+      "playerPoints": 59,
+      "total": 933.5,
       "rank": 7,
       "finance": -2000
     },
@@ -21201,7 +21458,7 @@
       "roundWins": 0,
       "exactDoubles": 0,
       "playerPoints": 73,
-      "total": 841,
+      "total": 880,
       "rank": 8,
       "finance": -2500
     },
@@ -21210,7 +21467,7 @@
       "roundWins": 0,
       "exactDoubles": 1,
       "playerPoints": 44,
-      "total": 797.5,
+      "total": 833.5,
       "rank": 9,
       "finance": -3000
     },
@@ -21219,7 +21476,7 @@
       "roundWins": 0,
       "exactDoubles": 1,
       "playerPoints": 64.5,
-      "total": 786.5,
+      "total": 811.5,
       "rank": 10,
       "finance": -3500
     }
@@ -21637,17 +21894,17 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-09T14:21:50.225238+00:00",
-  "fingerprint": "1d0d07c98f21cb4b9752a4bff278315d9ebf3a6b10c9fbe04958119bff8cf668",
+  "generatedAt": "2026-12-09T22:53:55.481949+00:00",
+  "fingerprint": "ca83a5390f4beb5f83f25265e14860239854c8132cc7060a9724d9fcac44743e",
   "health": {
     "status": "warning",
-    "lastSuccessfulRunAt": "2026-12-09T14:21:50.225576+00:00",
-    "lastDataChangeAt": "2026-12-09T14:21:50.225238+00:00",
-    "fingerprint": "1d0d07c98f21cb4b9752a4bff278315d9ebf3a6b10c9fbe04958119bff8cf668",
+    "lastSuccessfulRunAt": "2026-12-09T22:53:55.482198+00:00",
+    "lastDataChangeAt": "2026-12-09T22:53:55.481949+00:00",
+    "fingerprint": "ca83a5390f4beb5f83f25265e14860239854c8132cc7060a9724d9fcac44743e",
     "footballProvider": "ESPN public football feed",
     "sources": {
-      "footballFetchedAt": "2026-12-09T14:21:07.810083+00:00",
-      "whatsappFetchedAt": "2026-12-09T14:21:09.845Z"
+      "footballFetchedAt": "2026-12-09T22:52:53.766863+00:00",
+      "whatsappFetchedAt": "2026-12-09T22:52:54.821Z"
     },
     "whatsappFile": "",
     "whatsappLastMessageAt": null,
@@ -21669,8 +21926,7 @@
       "playerResolution": {
         "statuses": {
           "did_not_play": 2,
-          "pending": 2,
-          "resolved": 114
+          "resolved": 116
         },
         "methods": {
           "exact": 38,
