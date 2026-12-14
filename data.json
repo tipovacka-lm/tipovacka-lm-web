@@ -21894,17 +21894,17 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-14T06:34:45.816348+00:00",
+  "generatedAt": "2026-12-14T06:45:48.585717+00:00",
   "fingerprint": "3dac0065131cd931808ca1537b480d23d282abb596a55b8cfd583fef5fdd9f7c",
   "health": {
     "status": "warning",
-    "lastSuccessfulRunAt": "2026-12-14T06:34:45.816596+00:00",
-    "lastDataChangeAt": "2026-12-14T06:34:45.816348+00:00",
+    "lastSuccessfulRunAt": "2026-12-14T06:45:48.586020+00:00",
+    "lastDataChangeAt": "2026-12-14T06:45:48.585717+00:00",
     "fingerprint": "3dac0065131cd931808ca1537b480d23d282abb596a55b8cfd583fef5fdd9f7c",
     "footballProvider": "ESPN public football feed",
     "sources": {
-      "footballFetchedAt": "2026-12-14T06:33:52.262217+00:00",
-      "whatsappFetchedAt": "2026-12-14T06:33:53.629Z"
+      "footballFetchedAt": "2026-12-14T06:44:56.750639+00:00",
+      "whatsappFetchedAt": "2026-12-14T06:44:58.059Z"
     },
     "whatsappFile": "",
     "whatsappLastMessageAt": null,
